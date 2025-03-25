@@ -47,12 +47,12 @@ The **Blood Donation Website** is a platform designed to facilitate the connecti
 ### 📋 **Installation**  
 1. Clone the repository:  
 ```bash
-git clone https://github.com/Programming-Hero-Web-Course4/b10a12-client-side-jasminaramim
+git clone https://github.com/jasminaramim/Blood-donation-website-client-side.git
 ```
 
 2. Install dependencies:  
 ```bash
-cd blood-donation-website
+cd Blood-donation-website-client-side
 npm install
 ```
 
