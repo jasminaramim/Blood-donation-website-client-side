@@ -40,8 +40,8 @@
     "react-router-dom": "^7.1.1",
     "react-spinners": "^0.15.0",
     "react-typed": "^2.0.12",
-    "sort-by": "^1.2.0",
-    "sweetalert2": "^11.15.10",
+    "sort-by": "^0.0.2",
+    "sweetalert2": "^11.6.13",
     "swiper": "^11.2.4",
     "typewriter-effect": "^2.21.0"
   },
